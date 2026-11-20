@@ -1,0 +1,6 @@
+# Godot editor import metadata (not needed to serve the web build)
+*.import
+
+# OS metadata
+.DS_Store
+Thumbs.db
