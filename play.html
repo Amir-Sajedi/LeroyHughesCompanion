@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Play the build — Leroy Hughes</title>
-  <meta name="description" content="Boot the Leroy Hughes browser build. Keyboard and touch controls, fullscreen, and focus release instructions.">
+  <title>Play the web version — Leroy Hughes</title>
+  <meta name="description" content="Boot the Leroy Hughes web version. Keyboard and touch controls, fullscreen, and focus release instructions.">
   <meta name="theme-color" content="#07080f">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/ui/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/img/ui/favicon-64.png">
@@ -15,8 +15,8 @@
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/pages.css">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Play the build — Leroy Hughes">
-  <meta property="og:description" content="The browser build is in the launch bay. Boot it when you are ready.">
+  <meta property="og:title" content="Play the web version — Leroy Hughes">
+  <meta property="og:description" content="The web version is in the launch bay. Boot it when you are ready.">
   <meta property="og:image" content="assets/img/ui/og-cover.png">
   <meta name="twitter:card" content="summary_large_image">
   <script src="js/main.js" defer></script>
@@ -28,11 +28,11 @@
     <div class="container">
       <section class="page-masthead page-masthead--teal play-masthead" aria-labelledby="play-title">
         <div class="page-masthead__inner">
-          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Play / web build</p>
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Play / web version</p>
           <h1 id="play-title">Take the controls.</h1>
           <p class="page-masthead__lede">The archive copy is loaded on demand. Boot it, click inside the frame to give the game your keyboard, and use the release button whenever you need to get back to the page.</p>
           <div class="page-masthead__meta">
-            <span class="tag tag--warm">Web build 1.3.0</span>
+            <span class="tag tag--warm">Web version v1.3</span>
             <span class="tag">Keyboard + touch</span>
             <span class="tag tag--steel">No install</span>
           </div>
@@ -57,12 +57,12 @@
 
           <div class="game-boot">
             <div class="game-boot__meta">
-              <span class="tag tag--warm">Browser build</span>
+              <span class="tag tag--warm">Web version</span>
               <span class="tag">Godot 4.4.1</span>
             </div>
             <h2>Ready when you are.</h2>
             <p>Boot the archive copy of the game in this frame. The export downloads from the local <code>game/</code> folder on demand.</p>
-            <button class="btn btn--signal" type="button" data-game-boot>Boot web build <span class="arrow-glyph" aria-hidden="true"></span></button>
+            <button class="btn btn--signal" type="button" data-game-boot>Boot the game <span class="arrow-glyph" aria-hidden="true"></span></button>
             <p class="meta">Click to load // no autoplay</p>
           </div>
 
@@ -76,11 +76,17 @@
 
         <div class="game-meta">
           <span>Status: <strong data-game-status>Idle // ready to boot</strong></span>
-          <span>Build <strong>1.3.0</strong></span>
+          <span>Version <strong>v1.3</strong></span>
           <span>Source <strong>game/</strong></span>
           <span>Focus <strong>Click frame</strong></span>
         </div>
       </section>
+
+      <div class="version-links version-links--panel">
+        <span class="version-links__label">Official versions</span>
+        <a href="https://leroyhughes-game.manamir4179-cseys.arvanedge.ir/" target="_blank" rel="noopener">Web version v1.3 <span class="arrow-glyph arrow-glyph--small" aria-hidden="true"></span></a>
+        <a href="https://github.com/Amir-Sajedi/LeroyHughes/releases" target="_blank" rel="noopener">Android + Windows <span class="arrow-glyph arrow-glyph--small" aria-hidden="true"></span></a>
+      </div>
 
       <div class="play-info-grid">
         <section class="play-info" aria-labelledby="play-controls-title">

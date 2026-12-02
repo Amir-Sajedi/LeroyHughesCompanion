@@ -11,7 +11,7 @@
 
   const pageMeta = {
     overview: { crumb: "OVERVIEW", code: "LH-00" },
-    play: { crumb: "PLAY / WEB BUILD", code: "LH-01" },
+    play: { crumb: "PLAY / WEB VERSION", code: "LH-01" },
     guide: { crumb: "FIELD GUIDE", code: "LH-02" },
     world: { crumb: "WORLDS / ARCHIVE", code: "LH-03" },
     devlog: { crumb: "DEVLOG / DISPATCHES", code: "LH-04" },
@@ -62,10 +62,10 @@
       "</a>" +
       '<nav class="primary-nav" id="primary-nav" aria-label="Primary">' +
       links +
-      '<a class="nav-link nav-link--cta" href="play.html">Play the build <span class="arrow-glyph" aria-hidden="true"></span></a>' +
+      '<a class="nav-link nav-link--cta" href="play.html">Play web version <span class="arrow-glyph" aria-hidden="true"></span></a>' +
       "</nav>" +
       '<div class="command-actions">' +
-      '<span class="build-chip"><span class="status-dot status-dot--pilot" aria-hidden="true"></span> Web build 1.3.0</span>' +
+      '<span class="build-chip"><span class="status-dot status-dot--pilot" aria-hidden="true"></span> Web version v1.3</span>' +
       '<a class="btn btn--signal btn--small" href="play.html">Play now <span class="arrow-glyph" aria-hidden="true"></span></a>' +
       "</div>" +
       '<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>' +
@@ -76,7 +76,7 @@
       '<p class="crumb"><span class="' + current.code + '">MISSION CONTROL</span><span class="crumb__slash" aria-hidden="true">/</span><strong>' +
       current.crumb +
       "</strong></p>" +
-      '<div class="subnav-meta"><span>Web export // 1.3.0</span><span>Three worlds</span></div>' +
+      '<div class="subnav-meta"><span>Web version v1.3</span><span>Three worlds</span></div>' +
       "</div>" +
       "</div>" +
       "</header>";
@@ -126,10 +126,10 @@
       '<span class="brand-copy"><span class="brand-name">Leroy Hughes</span><span class="brand-sub">Orbital companion</span></span>' +
       "</a>" +
       "<p>An independent companion archive for a small hand-crafted platformer. Built in the game’s own pixel language.</p>" +
-      '<span class="meta">Mission archive // build 1.3.0</span>' +
+      '<span class="meta">Mission archive // web v1.3</span>' +
       "</div>" +
       '<div class="footer-col"><h2>Explore</h2><ul>' +
-      '<li><a href="play.html">Play in browser</a></li>' +
+      '<li><a href="play.html">Play web version</a></li>' +
       '<li><a href="guide.html">Field guide</a></li>' +
       '<li><a href="world.html">Worlds</a></li>' +
       '<li><a href="devlog.html">Devlog</a></li>' +
@@ -140,6 +140,11 @@
       '<li><a href="about.html#open-items">Open items</a></li>' +
       '<li><a href="style-guide.html">Style guide</a></li>' +
       '<li><a href="README.md">Readme</a></li>' +
+      "</ul></div>" +
+      '<div class="footer-col"><h2>Versions</h2><ul>' +
+      '<li><a href="https://leroyhughes-game.manamir4179-cseys.arvanedge.ir/" target="_blank" rel="noopener">Web v1.3</a></li>' +
+      '<li><a href="https://github.com/Amir-Sajedi/LeroyHughes/releases" target="_blank" rel="noopener">Android + Windows</a></li>' +
+      '<li><a href="https://github.com/Amir-Sajedi" target="_blank" rel="noopener">GitHub</a></li>' +
       "</ul></div>" +
       "</div>" +
       '<div class="container footer-meta">' +

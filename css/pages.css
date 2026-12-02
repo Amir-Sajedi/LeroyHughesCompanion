@@ -233,7 +233,7 @@
   bottom: var(--s-8);
   left: var(--s-8);
   z-index: 3;
-  width: 104px;
+  width: 96px;
   height: auto;
   image-rendering: pixelated;
   filter: drop-shadow(4px 4px 0 var(--c-carbon));
@@ -1620,7 +1620,7 @@
   }
 
   .hero-pilot {
-    width: 72px;
+    width: 64px;
   }
 
   .home-hero__foot {

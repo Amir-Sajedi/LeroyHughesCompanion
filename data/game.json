@@ -6,8 +6,13 @@
     "company": "AlpheX",
     "recordedDate": "6/5/2025"
   },
+  "links": {
+    "web": "https://leroyhughes-game.manamir4179-cseys.arvanedge.ir/",
+    "ports": "https://github.com/Amir-Sajedi/LeroyHughes/releases",
+    "github": "https://github.com/Amir-Sajedi"
+  },
   "build": {
-    "version": "1.3.0",
+    "version": "1.3",
     "engine": "Godot web export",
     "exportType": "debug",
     "path": "game/",
@@ -58,7 +63,7 @@
     "Official logo or wordmark",
     "Canonical level names",
     "Trailer and key art",
-    "Store, press-kit, social and contact links",
+    "Press kit, social and contact links",
     "Cleared game audio"
   ]
 }

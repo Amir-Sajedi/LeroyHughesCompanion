@@ -1,6 +1,6 @@
 # Leroy Hughes — Orbital Companion
 
-A static companion archive for **Leroy Hughes**, a hand-crafted 2D platformer about a small pilot crossing three hostile orbits. The site packages the supplied Godot web export, a field guide, a spoiler-light world archive, a source-backed devlog, credits and the project's design system.
+A static companion archive for **Leroy Hughes**, a hand-crafted 2D platformer about a small pilot crossing three hostile orbits. The site packages the supplied Godot web export, a field guide, a spoiler-light world archive, a source-backed devlog, credits and the project's design system. It covers the official web version v1.3 and the Android and Windows ports.
 
 The companion was built to sit beside the game, not in front of it: the game downloads only when requested, the export under `game/` is untouched, and missing information is labelled as an open item instead of invented.
 
@@ -16,6 +16,12 @@ python -m http.server 4173 --bind 127.0.0.1
 Open <http://127.0.0.1:4173/>. A local server is recommended for the in-browser game; the rest of the site also opens correctly by double-clicking `index.html`.
 
 To publish on GitHub Pages, serve the repository root. Keep `game/`, `assets/`, `css/`, `js/` and the HTML pages together so the relative paths continue to resolve.
+
+## Official links
+
+- **Web version v1.3:** <https://leroyhughes-game.manamir4179-cseys.arvanedge.ir/>
+- **Android and Windows ports:** <https://github.com/Amir-Sajedi/LeroyHughes/releases>
+- **Amir Sajedi on GitHub:** <https://github.com/Amir-Sajedi>
 
 ## Structure
 
@@ -46,7 +52,7 @@ The site is deliberately static-first. Page copy lives in the HTML so every page
 
 Content was checked against the Godot project and the supplied export: three numbered levels, Easy/Hard difficulty, the 90-second Hard timer, the World 02 hidden message, the in-game credits and the build's known debug-export error. The archive uses neutral labels (`World 01`, `02`, `03`) because the project does not ship canonical level names.
 
-No official wordmark, key art, trailer, store listing, social account, press kit or contact address was present. Those remain TODOs rather than fabricated assets. The project's `README` identifies **Amir Sajedi** as designer, **AlpheX** as company, and **6/5/2025** as the recorded date.
+No official wordmark, key art, trailer, press kit, canonical level names or dedicated contact address was present. Those remain TODOs rather than fabricated assets. The project's `README` identifies **Amir Sajedi** as designer, **AlpheX** as company, and **6/5/2025** as the recorded date. Official version links are listed above.
 
 ## Fonts and audio
 
@@ -66,8 +72,8 @@ No official wordmark, key art, trailer, store listing, social account, press kit
 - [ ] **Debug export crash (P0).** The supplied build identifies itself as a debug export. Starting a new game can stop at `SceneTransition.change_scene_to_file` with `Invalid access to property or key 'scene_changed' on a base object of type 'SceneTree'`, leaving the canvas black. The correct fix is a release re-export from the Godot project. `game/` was intentionally not patched.
 - [ ] Replace the debug web export once a tested release build exists.
 - [ ] Add an official logo/wordmark, key art, trailer and canonical level names if the project publishes them.
-- [ ] Add verified store, press-kit, social and contact links when available.
-- [ ] Confirm release notes and dates for the web build; `data/game.json` currently records only source-backed facts.
+- [ ] Add a press kit, social accounts and a dedicated contact address when available.
+- [ ] Confirm release notes and dates for the web build; `data/game.json` records only source-backed facts.
 - [ ] Clear and license game audio before adding a soundtrack.
 - [ ] Re-run the 360/768/1440 visual and keyboard checks after any future content change.
 
