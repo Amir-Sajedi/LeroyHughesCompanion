@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Devlog — Leroy Hughes</title>
+  <meta name="description" content="Dispatch notes, field observations and open questions from the Leroy Hughes companion archive.">
+  <meta name="theme-color" content="#07080f">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/ui/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/ui/favicon-64.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/ui/favicon-180.png">
+  <link rel="preload" href="assets/fonts/kenney-pixel-square.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Devlog — Leroy Hughes">
+  <meta property="og:description" content="Dispatches from the companion archive.">
+  <meta property="og:image" content="assets/img/ui/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="devlog">
+  <div data-site-header></div>
+
+  <main id="main">
+    <div class="container">
+      <section class="page-masthead page-masthead--red" aria-labelledby="devlog-title">
+        <div class="page-masthead__inner">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Devlog / dispatches</p>
+          <h1 id="devlog-title">Notes from the archive.</h1>
+          <p class="page-masthead__lede">Build notes, field observations and the things the project does not tell you yet. Every entry is either sourced from the game or marked as an open item.</p>
+          <div class="page-masthead__meta">
+            <span class="tag tag--warm">05 entries</span>
+            <span class="tag">Source-backed</span>
+            <span class="tag tag--steel">Dates TODO</span>
+          </div>
+        </div>
+        <span class="page-masthead__index" aria-hidden="true">04</span>
+      </section>
+
+      <div class="shell">
+        <div class="content">
+          <section aria-labelledby="log-title">
+            <div class="section-label">
+              <span class="section-label__index" aria-hidden="true">01</span>
+              <h2 class="section-label__title" id="log-title">All dispatches</h2>
+              <span class="section-label__rule" aria-hidden="true"></span>
+              <span class="section-label__meta">Newest first</span>
+            </div>
+
+            <div class="log-toolbar">
+              <div class="tabs" data-log-filters aria-label="Filter dispatches">
+                <button class="tab" type="button" data-filter="all" aria-pressed="true">All</button>
+                <button class="tab" type="button" data-filter="build" aria-pressed="false">Build</button>
+                <button class="tab" type="button" data-filter="field" aria-pressed="false">Field notes</button>
+                <button class="tab" type="button" data-filter="secret" aria-pressed="false">Secrets</button>
+                <button class="tab" type="button" data-filter="todo" aria-pressed="false">TODO</button>
+              </div>
+              <span class="log-count" data-log-count aria-live="polite">05 entries shown</span>
+            </div>
+
+            <div class="log-list" data-log-list>
+              <article class="log-entry" id="build-1-3-0" data-category="build">
+                <span class="log-entry__date">Archive<br>undated</span>
+                <span class="log-entry__marker" aria-hidden="true"></span>
+                <div class="log-entry__body">
+                  <div class="log-entry__kicker"><span class="tag tag--warm">Build</span><span class="meta">Web export</span></div>
+                  <h2>Build 1.3.0 joins the web archive</h2>
+                  <p>The supplied Godot web export is preserved under <code>game/</code> and served on demand from the play page. No files inside the export were changed to make this companion site.</p>
+                </div>
+                <span class="log-entry__arrow" aria-hidden="true"><span class="arrow-glyph"></span></span>
+              </article>
+
+              <article class="log-entry" id="hard-mode" data-category="field">
+                <span class="log-entry__date">Field note<br>02</span>
+                <span class="log-entry__marker" aria-hidden="true"></span>
+                <div class="log-entry__body">
+                  <div class="log-entry__kicker"><span class="tag">Field note</span><span class="meta">Difficulty</span></div>
+                  <h2>Hard mode starts the clock</h2>
+                  <p>Hard adds a 90-second level timer and keeps the full trap set. Easy removes the clock and some of the traps, which makes it the cleaner place to learn a room before the timed run.</p>
+                </div>
+                <span class="log-entry__arrow" aria-hidden="true"><span class="arrow-glyph"></span></span>
+              </article>
+
+              <article class="log-entry" id="transmission" data-category="secret">
+                <span class="log-entry__date">World 02<br>found</span>
+                <span class="log-entry__marker" aria-hidden="true"></span>
+                <div class="log-entry__body">
+                  <div class="log-entry__kicker"><span class="tag tag--warm">Secret</span><span class="meta">Level files</span></div>
+                  <h2>A private message is waiting in level two</h2>
+                  <p>“ily so much leroy, thx for the cat! says iiaf (iriaf)” is stored in the second level. It is a personal note, not a gameplay hint. <a href="world.html#transmission">Read the preserved transcript</a>.</p>
+                </div>
+                <span class="log-entry__arrow" aria-hidden="true"><span class="arrow-glyph"></span></span>
+              </article>
+
+              <article class="log-entry" id="debug-export" data-category="build">
+                <span class="log-entry__date">Build note<br>open</span>
+                <span class="log-entry__marker" aria-hidden="true"></span>
+                <div class="log-entry__body">
+                  <div class="log-entry__kicker"><span class="tag">Build</span><span class="meta">Known issue</span></div>
+                  <h2>About the supplied debug export</h2>
+                  <p>The export identifies itself as a debug build. Scene transitions can stop on a <code>SceneTree.scene_changed</code> script error in the supplied files. The companion frame does not patch <code>game/</code>; a release re-export is the correct fix.</p>
+                </div>
+                <span class="log-entry__arrow" aria-hidden="true"><span class="arrow-glyph"></span></span>
+              </article>
+
+              <article class="log-entry" id="next-dispatch" data-category="todo">
+                <span class="log-entry__date">Date<br>TODO</span>
+                <span class="log-entry__marker" aria-hidden="true"></span>
+                <div class="log-entry__body">
+                  <div class="log-entry__kicker"><span class="tag tag--warm">TODO</span><span class="meta">Unverified</span></div>
+                  <h2>The next dispatch is not written yet</h2>
+                  <p>No post-1.3.0 patch notes, release dates, store links or social accounts exist in the project. This slot is reserved for verified information when it is available.</p>
+                </div>
+                <span class="log-entry__arrow" aria-hidden="true"><span class="arrow-glyph"></span></span>
+              </article>
+            </div>
+
+            <div class="info-box info-box--quiet archive-note">
+              <h3 class="info-box__title">Archive policy</h3>
+              <p>No dates or announcements are invented. If a source is missing, the entry says so. Field notes describe what the game and its files actually contain; design commentary stays on this side of the line.</p>
+            </div>
+          </section>
+        </div>
+
+        <aside class="rail" aria-label="Devlog shortcuts">
+          <section class="play-panel" style="--space-art: url('../assets/img/backgrounds/level2-dusk.webp')" aria-labelledby="devlog-play-title">
+            <div class="play-panel__top">
+              <p class="play-panel__label"><span class="status-dot" aria-hidden="true"></span> Launch bay</p>
+              <span class="play-panel__code">v1.3.0</span>
+            </div>
+            <h2 class="play-panel__title" id="devlog-play-title">Check the build</h2>
+            <p class="play-panel__meta">Notes are cheaper than playtests</p>
+            <a class="btn btn--signal" href="play.html">Boot the build <span class="arrow-glyph" aria-hidden="true"></span></a>
+            <img class="play-panel__pilot" src="assets/img/sprites/player-idle-8x.png" width="64" height="64" alt="" aria-hidden="true">
+          </section>
+
+          <section class="rail-panel" aria-labelledby="rail-devlog-title">
+            <div class="rail-panel__head"><span id="rail-devlog-title">Archive key</span><span>LH-04</span></div>
+            <div class="rail-panel__body">
+              <dl class="data-list">
+                <div class="data-row"><dt>Build</dt><dd>1.3.0</dd></div>
+                <div class="data-row"><dt>Export</dt><dd>Debug</dd></div>
+                <div class="data-row"><dt>Source</dt><dd>game/</dd></div>
+                <div class="data-row"><dt>Dates</dt><dd>TODO</dd></div>
+              </dl>
+            </div>
+          </section>
+
+          <div class="info-box">
+            <h3 class="info-box__title">Missing something?</h3>
+            <p>Official links, a press kit and a contact address do not exist in the supplied project. The about page keeps an honest list of open items.</p>
+            <p><a href="about.html#open-items">View open items</a></p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div data-site-footer></div>
+</body>
+</html>

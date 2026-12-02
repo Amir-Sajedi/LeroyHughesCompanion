@@ -1,0 +1,64 @@
+{
+  "title": "Leroy Hughes",
+  "tagline": "A hand-crafted 2D platformer through three hostile orbits.",
+  "credit": {
+    "designer": "Amir Sajedi",
+    "company": "AlpheX",
+    "recordedDate": "6/5/2025"
+  },
+  "build": {
+    "version": "1.3.0",
+    "engine": "Godot web export",
+    "exportType": "debug",
+    "path": "game/",
+    "knownIssue": {
+      "severity": "P0",
+      "summary": "Starting a new game can stop on a SceneTree.scene_changed error in scene_transition.gd, leaving the canvas black.",
+      "resolution": "Release re-export from the Godot project. Files under game/ are intentionally not patched."
+    }
+  },
+  "levels": [
+    {
+      "number": 1,
+      "archiveName": "World 01",
+      "theme": "Dawn",
+      "background": "dawn.webp",
+      "features": ["Jump pads", "Saws", "Spike balls", "Checkpoint"]
+    },
+    {
+      "number": 2,
+      "archiveName": "World 02",
+      "theme": "Dusk transit",
+      "background": "level2-dusk.webp",
+      "features": ["Dusk transit", "Hidden message", "Respawn point"]
+    },
+    {
+      "number": 3,
+      "archiveName": "World 03",
+      "theme": "Deep field",
+      "background": "level3-galaxy.webp",
+      "features": ["Final level", "Galaxy", "Trophy"]
+    }
+  ],
+  "modes": {
+    "easy": "No level timer; some traps removed.",
+    "hard": "Full trap set; 90-second level timer."
+  },
+  "controls": {
+    "move": ["A", "D", "Left Arrow", "Right Arrow"],
+    "jump": "Space",
+    "restart": "R",
+    "quit": "Esc"
+  },
+  "hiddenMessage": {
+    "level": 2,
+    "text": "ily so much leroy, thx for the cat! says iiaf (iriaf)"
+  },
+  "openItems": [
+    "Official logo or wordmark",
+    "Canonical level names",
+    "Trailer and key art",
+    "Store, press-kit, social and contact links",
+    "Cleared game audio"
+  ]
+}

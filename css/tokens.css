@@ -1,0 +1,160 @@
+/* ==========================================================================
+   LEROY HUGHES — DESIGN TOKENS
+   Dark mission-control translation. All site colors and spacing live here.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Kenney Pixel Square";
+  src: url("../assets/fonts/kenney-pixel-square.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+
+  /* --- Typefaces ------------------------------------------------------- */
+  --font-display: "Kenney Pixel Square", "Courier New", monospace;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  --type-display: clamp(48px, 7.4vw, 72px);
+  --type-h1: clamp(32px, 4.4vw, 48px);
+  --type-h2: 32px;
+  --type-h3: 24px;
+  --type-lg: 18px;
+  --type-body: 16px;
+  --type-small: 14px;
+  --type-micro: 12px;
+
+  --lh-display: 0.92;
+  --lh-heading: 1.06;
+  --lh-body: 1.65;
+  --track-ui: 0.08em;
+  --track-label: 0.16em;
+
+  /* --- Surfaces and ink ------------------------------------------------ */
+  --c-canvas: #10132a;
+  --c-canvas-deep: #0a0d1e;
+  --c-space: #0b0f2e;
+  --c-space-2: #12173d;
+  --c-plate: #1b2142;
+  --c-plate-raised: #222a52;
+  --c-plate-soft: #252d57;
+  --c-inset: #171b36;
+  --c-inset-deep: #0d1024;
+  --c-carbon: #07080f;
+  --c-carbon-soft: #0b0d18;
+  --c-outline: #211f30;
+
+  --c-text: #e6e9f5;
+  --c-text-2: #9aa6d6;
+  --c-text-dim: #8e99c4;
+  --c-white: #ffffff;
+
+  --c-line: #2b3567;
+  --c-line-strong: #3d4f97;
+  --c-bevel-light: #6f84c7;
+  --c-bevel-mid: #4b5f9e;
+  --c-bevel-shadow: #090b17;
+  --c-grid: rgba(111, 132, 199, 0.065);
+  --c-halftone: rgba(111, 132, 199, 0.16);
+  --c-scrim: rgba(7, 8, 15, 0.72);
+
+  /* --- Reserved design signals: warm = action ------------------------- */
+  --c-signal: #f68d1f;
+  --c-signal-shadow: #8b3d00;
+  --c-amber: #ecab37;
+  --c-nav-gold: #e48600;
+  --c-danger: #e60012;
+  --c-danger-deep: #a7011b;
+
+  /* --- Page / hero tints ---------------------------------------------- */
+  --c-teal-deep: #0f3a47;
+  --c-red-deep: #4a1618;
+  --c-violet-deep: #2a1d4d;
+
+  /* --- Sampled game accents (decorative / informational) --------------- */
+  --c-pilot: #6cd9f1;
+  --c-pilot-ice: #acf7fa;
+  --c-suit: #2facda;
+  --c-visor: #cf9e6e;
+  --c-steel: #858d99;
+  --c-ember: #e68d41;
+  --c-violet: #7161bd;
+
+  /* --- Spacing scale: 2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 ---------------- */
+  --s-2: 2px;
+  --s-4: 4px;
+  --s-8: 8px;
+  --s-12: 12px;
+  --s-16: 16px;
+  --s-24: 24px;
+  --s-32: 32px;
+  --s-48: 48px;
+
+  /* --- Layout ---------------------------------------------------------- */
+  --w-page: 1080px;
+  --w-rail: 248px;
+  --gutter: 24px;
+  --header-h: 64px;
+  --subnav-h: 34px;
+  --touch: 44px;
+  --focus-width: 2px;
+  --focus-offset: 2px;
+
+  /* --- Bevels, cuts, shadows: hard edges only -------------------------- */
+  --bw: 1px;
+  --edge: 0 0 0 1px var(--c-carbon);
+  --bevel-plate:
+    inset var(--bw) var(--bw) 0 var(--c-bevel-light),
+    inset calc(var(--bw) * -1) calc(var(--bw) * -1) 0 var(--c-bevel-shadow),
+    var(--edge);
+  --bevel-raised:
+    inset var(--bw) var(--bw) 0 var(--c-bevel-mid),
+    inset calc(var(--bw) * -2) calc(var(--bw) * -2) 0 var(--c-bevel-shadow),
+    0 0 0 1px var(--c-carbon);
+  --bevel-inset:
+    inset var(--bw) var(--bw) 0 var(--c-bevel-shadow),
+    inset calc(var(--bw) * -1) calc(var(--bw) * -1) 0 var(--c-line-strong),
+    0 0 0 1px var(--c-carbon);
+  --bevel-command:
+    inset var(--bw) var(--bw) 0 var(--c-line),
+    inset calc(var(--bw) * -1) calc(var(--bw) * -1) 0 var(--c-carbon),
+    0 0 0 1px var(--c-carbon);
+  --bevel-pressed:
+    inset calc(var(--bw) * 2) calc(var(--bw) * 2) 0 var(--c-bevel-shadow),
+    inset calc(var(--bw) * -2) calc(var(--bw) * -2) 0 var(--c-bevel-mid),
+    0 0 0 1px var(--c-carbon);
+  --shadow-plate: 6px 6px 0 var(--c-carbon);
+  --shadow-button: 4px 4px 0 var(--c-carbon);
+  --shadow-small: 3px 3px 0 var(--c-carbon);
+
+  --chamfer-sm: 8px;
+  --chamfer: 14px;
+  --chamfer-lg: 22px;
+  --radius-1: 2px;
+
+  /* --- Motion ---------------------------------------------------------- */
+  --t-fast: 80ms;
+  --t-med: 160ms;
+  --t-slow: 360ms;
+}
+
+@media (max-width: 900px) {
+  :root {
+    --gutter: 16px;
+    --type-h2: 24px;
+    --type-h3: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --type-display: 48px;
+    --type-h1: 32px;
+    --type-h2: 24px;
+    --type-h3: 20px;
+    --gutter: 12px;
+  }
+}

@@ -1,220 +1,295 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
-		<title>LeroyHughes</title>
-		<style>
-html, body, #canvas {
-	margin: 0;
-	padding: 0;
-	border: 0;
-}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leroy Hughes — Orbital Companion</title>
+  <meta name="description" content="An independent companion archive for Leroy Hughes, a hand-crafted 2D space platformer. Play the browser build, read the field guide and explore three worlds.">
+  <meta name="theme-color" content="#07080f">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/ui/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/ui/favicon-64.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/ui/favicon-180.png">
+  <link rel="preload" href="assets/fonts/kenney-pixel-square.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Leroy Hughes — Orbital Companion">
+  <meta property="og:description" content="A companion archive for a small hand-crafted 2D space platformer. Three worlds, two difficulties, one pilot.">
+  <meta property="og:image" content="assets/img/ui/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="overview">
+  <div data-site-header></div>
 
-body {
-	color: white;
-	background-color: black;
-	overflow: hidden;
-	touch-action: none;
-}
+  <main id="main">
+    <div class="container">
+      <section class="home-hero" style="--hero-art: url('../assets/img/backgrounds/space.webp')" aria-labelledby="hero-title">
+        <div class="home-hero__art" aria-hidden="true"></div>
 
-#canvas {
-	display: block;
-}
+        <div class="home-hero__copy">
+          <div class="home-hero__eyebrow">
+            <span class="status-dot status-dot--live" aria-hidden="true"></span>
+            <span class="overline">Browser build // 1.3.0</span>
+          </div>
+          <h1 class="wordmark" id="hero-title">Leroy<br>Hughes<em>!</em></h1>
+          <p class="home-hero__lede">A hand-crafted 2D platformer through three hostile orbits. Time the jump, read the room, and find the route the level hides.</p>
+          <div class="home-hero__actions">
+            <a class="btn btn--signal" href="play.html">Launch web build <span class="arrow-glyph" aria-hidden="true"></span></a>
+            <a class="btn btn--ghost" href="guide.html">Read the field guide</a>
+          </div>
+          <div class="hero-stats" aria-label="Game at a glance">
+            <div class="hero-stat">
+              <span class="hero-stat__value">03</span>
+              <span class="hero-stat__label">Hand-built levels</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat__value">02</span>
+              <span class="hero-stat__label">Difficulty modes</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat__value">01</span>
+              <span class="hero-stat__label">Stubborn pilot</span>
+            </div>
+          </div>
+        </div>
 
-#canvas:focus {
-	outline: none;
-}
+        <div class="home-hero__media">
+          <span class="hero-sticker" aria-hidden="true">Field capture</span>
+          <figure class="hero-capture">
+            <img src="assets/img/screens/play-01.webp" width="1738" height="985" alt="Gameplay capture: the blue-suited pilot jumps above copper platforms covered with spinning saw blades against a purple nebula.">
+            <figcaption>
+              <span>World 01 // traversal</span>
+              <span class="hero-capture__code">Capture 01</span>
+            </figcaption>
+          </figure>
+          <img class="hero-pilot" src="assets/img/sprites/player-idle-8x.png" width="104" height="104" alt="" aria-hidden="true">
+        </div>
 
-#status, #status-splash, #status-progress {
-	position: absolute;
-	left: 0;
-	right: 0;
-}
+        <div class="home-hero__foot">
+          <span><span class="status-dot status-dot--pilot" aria-hidden="true"></span> Mission status: build online</span>
+          <span>Keyboard + touch // three worlds</span>
+          <a href="devlog.html">Read the latest dispatch <span class="arrow-glyph arrow-glyph--small" aria-hidden="true"></span></a>
+        </div>
+      </section>
 
-#status, #status-splash {
-	top: 0;
-	bottom: 0;
-}
+      <div class="shell">
+        <div class="content">
+          <section class="section" aria-labelledby="brief-title">
+            <div class="section-label">
+              <span class="section-label__index" aria-hidden="true">01</span>
+              <h2 class="section-label__title" id="brief-title">Mission brief</h2>
+              <span class="section-label__rule" aria-hidden="true"></span>
+              <span class="section-label__meta">Read // 02 min</span>
+            </div>
 
-#status {
-	background-color: #242424;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-	visibility: hidden;
-}
+            <div class="mission-brief">
+              <div class="mission-brief__copy">
+                <h3>Small pilot. Long way down.</h3>
+                <p>Leroy Hughes is a classic-inspired platformer built around careful movement, handmade levels, and the small thrill of seeing the next room for the first time.</p>
+                <p>It was made in memory of aerospace engineers <strong>Leroy Grumman</strong> and <strong>Howard Hughes</strong>. The orbit is dangerous. The controls are simple. The landing is worth it.</p>
+              </div>
 
-#status-splash {
-	max-height: 100%;
-	max-width: 100%;
-	margin: auto;
-}
+              <aside class="panel record-panel" aria-label="Flight record">
+                <div class="panel__head">
+                  <h3 class="panel__title">Flight record</h3>
+                  <span class="panel__code">LH-01</span>
+                </div>
+                <div class="panel__body">
+                  <dl class="data-list">
+                    <div class="data-row"><dt>Build</dt><dd>Web 1.3.0</dd></div>
+                    <div class="data-row"><dt>Engine</dt><dd>Godot 4.4.1</dd></div>
+                    <div class="data-row"><dt>Levels</dt><dd>03</dd></div>
+                    <div class="data-row"><dt>Modes</dt><dd>Easy / Hard</dd></div>
+                    <div class="data-row"><dt>Input</dt><dd>Keys + touch</dd></div>
+                  </dl>
+                </div>
+              </aside>
+            </div>
+          </section>
 
-#status-splash.show-image--false {
-	display: none;
-}
+          <section class="section" aria-labelledby="systems-title">
+            <div class="section-label">
+              <span class="section-label__index" aria-hidden="true">02</span>
+              <h2 class="section-label__title" id="systems-title">Flight systems</h2>
+              <span class="section-label__rule" aria-hidden="true"></span>
+              <span class="section-label__meta">04 modules</span>
+            </div>
 
-#status-splash.fullsize--true {
-	height: 100%;
-	width: 100%;
-	object-fit: contain;
-}
+            <div class="feature-grid">
+              <article class="feature-tile">
+                <div class="feature-tile__top">
+                  <span class="feature-tile__icon"><img src="assets/img/sprites/jump-pad-frame.png" width="28" height="28" alt=""></span>
+                  <span class="feature-tile__id">SYS-01</span>
+                </div>
+                <h3>Jump pads</h3>
+                <p>Step on a pad and let it throw you. The extra height is the difference between a clean line and a long fall.</p>
+                <div class="feature-tile__foot"><span class="meta">Movement</span><span class="arrow-glyph arrow-glyph--small" aria-hidden="true"></span></div>
+              </article>
 
-#status-splash.use-filter--false {
-	image-rendering: pixelated;
-}
+              <article class="feature-tile">
+                <div class="feature-tile__top">
+                  <span class="feature-tile__icon"><img src="assets/img/sprites/saw-frame.png" width="38" height="38" alt=""></span>
+                  <span class="feature-tile__id">SYS-02</span>
+                </div>
+                <h3>Hazards keep time</h3>
+                <p>Saws and spike balls run on fixed loops. Watch one full pass before you step into the pattern.</p>
+                <div class="feature-tile__foot"><span class="meta">Traversal</span><span class="arrow-glyph arrow-glyph--small" aria-hidden="true"></span></div>
+              </article>
 
-#status-progress, #status-notice {
-	display: none;
-}
+              <article class="feature-tile">
+                <div class="feature-tile__top">
+                  <span class="feature-tile__icon"><img src="assets/img/sprites/checkpoint-frame.png" width="64" height="64" alt=""></span>
+                  <span class="feature-tile__id">SYS-03</span>
+                </div>
+                <h3>Checkpoints hold</h3>
+                <p>A lit checkpoint saves the run. When the room wins, you go back to the last rest instead of the start.</p>
+                <div class="feature-tile__foot"><span class="meta">Recovery</span><span class="arrow-glyph arrow-glyph--small" aria-hidden="true"></span></div>
+              </article>
 
-#status-progress {
-	bottom: 10%;
-	width: 50%;
-	margin: 0 auto;
-}
+              <article class="feature-tile">
+                <div class="feature-tile__top">
+                  <span class="feature-tile__icon"><img src="assets/img/sprites/trophy-frame.png" width="64" height="64" alt=""></span>
+                  <span class="feature-tile__id">SYS-04</span>
+                </div>
+                <h3>Reach the cup</h3>
+                <p>Every level ends at the trophy. Three clean finishes and the final screen is yours — gg champ.</p>
+                <div class="feature-tile__foot"><span class="meta">Objective</span><span class="arrow-glyph arrow-glyph--small" aria-hidden="true"></span></div>
+              </article>
+            </div>
+          </section>
 
-#status-notice {
-	background-color: #5b3943;
-	border-radius: 0.5rem;
-	border: 1px solid #9b3943;
-	color: #e0e0e0;
-	font-family: 'Noto Sans', 'Droid Sans', Arial, sans-serif;
-	line-height: 1.3;
-	margin: 0 2rem;
-	overflow: hidden;
-	padding: 1rem;
-	text-align: center;
-	z-index: 1;
-}
-		</style>
-		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
-<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+          <section class="section" aria-labelledby="dispatch-title">
+            <div class="section-label">
+              <span class="section-label__index" aria-hidden="true">03</span>
+              <h2 class="section-label__title" id="dispatch-title">Dispatch log</h2>
+              <span class="section-label__rule" aria-hidden="true"></span>
+              <span class="section-label__meta">Latest transmissions</span>
+            </div>
 
-	</head>
-	<body>
-		<canvas id="canvas">
-			Your browser does not support the canvas tag.
-		</canvas>
+            <div class="news-list">
+              <a class="news-row" href="devlog.html#build-1-3-0">
+                <span class="news-row__index" aria-hidden="true">01</span>
+                <span class="news-row__body">
+                  <span class="news-row__kicker"><span class="tag tag--warm">Build</span><span class="news-row__meta">Archive note</span></span>
+                  <span class="news-row__title">Build 1.3.0 joins the archive</span>
+                  <span class="news-row__excerpt">The web export is live in the launch bay, served exactly as supplied.</span>
+                </span>
+                <span class="news-row__arrow" aria-hidden="true"><span class="arrow-glyph"></span></span>
+              </a>
 
-		<noscript>
-			Your browser does not support JavaScript.
-		</noscript>
+              <a class="news-row" href="devlog.html#hard-mode">
+                <span class="news-row__index" aria-hidden="true">02</span>
+                <span class="news-row__body">
+                  <span class="news-row__kicker"><span class="tag">Field note</span><span class="news-row__meta">Difficulty</span></span>
+                  <span class="news-row__title">Hard mode starts the clock</span>
+                  <span class="news-row__excerpt">Ninety seconds, the full trap set, and no room for a second look.</span>
+                </span>
+                <span class="news-row__arrow" aria-hidden="true"><span class="arrow-glyph"></span></span>
+              </a>
 
-		<div id="status">
-			<img id="status-splash" class="show-image--true fullsize--true use-filter--true" src="index.png" alt="">
-			<progress id="status-progress"></progress>
-			<div id="status-notice"></div>
-		</div>
+              <a class="news-row" href="devlog.html#transmission">
+                <span class="news-row__index" aria-hidden="true">03</span>
+                <span class="news-row__body">
+                  <span class="news-row__kicker"><span class="tag tag--warm">Secret</span><span class="news-row__meta">World 02</span></span>
+                  <span class="news-row__title">A message is waiting in level two</span>
+                  <span class="news-row__excerpt">The level files carry a private note. You can read the transcript in the archive.</span>
+                </span>
+                <span class="news-row__arrow" aria-hidden="true"><span class="arrow-glyph"></span></span>
+              </a>
+            </div>
+          </section>
 
-		<script src="index.js"></script>
-		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":11475360,"index.wasm":52126319},"focusCanvas":true,"gdextensionLibs":[]};
-const GODOT_THREADS_ENABLED = false;
-const engine = new Engine(GODOT_CONFIG);
+          <section class="section" aria-labelledby="captures-title">
+            <div class="section-label">
+              <span class="section-label__index" aria-hidden="true">04</span>
+              <h2 class="section-label__title" id="captures-title">Visual record</h2>
+              <span class="section-label__rule" aria-hidden="true"></span>
+              <span class="section-label__meta">03 captures</span>
+            </div>
 
-(function () {
-	const statusOverlay = document.getElementById('status');
-	const statusProgress = document.getElementById('status-progress');
-	const statusNotice = document.getElementById('status-notice');
+            <div class="media-grid">
+              <figure class="media-frame">
+                <img src="assets/img/screens/title.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Leroy Hughes title screen with the words LEROY HUGHES! above Continue, New Game, Options and Quit buttons.">
+                <figcaption><span>Boot screen</span><span class="media-frame__code">01</span></figcaption>
+              </figure>
+              <figure class="media-frame">
+                <img src="assets/img/screens/play-01.webp" width="1738" height="985" loading="lazy" decoding="async" alt="The pilot crosses copper platforms while spinning saw blades fill the room under a purple sky.">
+                <figcaption><span>World 01</span><span class="media-frame__code">02</span></figcaption>
+              </figure>
+              <figure class="media-frame">
+                <img src="assets/img/screens/play-02.webp" width="1748" height="982" loading="lazy" decoding="async" alt="The pilot floats against a dark starfield with a crescent moon, asteroids and distant platforms.">
+                <figcaption><span>Deep field</span><span class="media-frame__code">03</span></figcaption>
+              </figure>
+            </div>
+          </section>
 
-	let initializing = true;
-	let statusMode = '';
+          <section class="promo-card home-cta" style="--promo-art: url('../assets/img/backgrounds/level3-galaxy.webp')" aria-labelledby="cta-title">
+            <div class="promo-card__content">
+              <p class="overline">The archive is open</p>
+              <h2 id="cta-title">Three worlds. One way through.</h2>
+              <p>Boot the browser build, take the controls, and see how far the little pilot gets. No install. No account. Just the next jump.</p>
+              <div class="promo-card__actions">
+                <a class="btn btn--signal" href="play.html">Launch the build <span class="arrow-glyph" aria-hidden="true"></span></a>
+                <a class="btn btn--secondary" href="world.html">Survey the worlds</a>
+              </div>
+            </div>
+          </section>
+        </div>
 
-	function setStatusMode(mode) {
-		if (statusMode === mode || !initializing) {
-			return;
-		}
-		if (mode === 'hidden') {
-			statusOverlay.remove();
-			initializing = false;
-			return;
-		}
-		statusOverlay.style.visibility = 'visible';
-		statusProgress.style.display = mode === 'progress' ? 'block' : 'none';
-		statusNotice.style.display = mode === 'notice' ? 'block' : 'none';
-		statusMode = mode;
-	}
+        <aside class="rail" aria-label="Quick access">
+          <section class="play-panel" style="--space-art: url('../assets/img/backgrounds/space.webp')" aria-labelledby="rail-play-title">
+            <div class="play-panel__top">
+              <p class="play-panel__label"><span class="status-dot status-dot--live" aria-hidden="true"></span> Launch bay</p>
+              <span class="play-panel__code">v1.3.0</span>
+            </div>
+            <h2 class="play-panel__title" id="rail-play-title">Take the controls</h2>
+            <p class="play-panel__meta">Browser build // keyboard + touch</p>
+            <a class="btn btn--signal" href="play.html">Play now <span class="arrow-glyph" aria-hidden="true"></span></a>
+            <img class="play-panel__pilot" src="assets/img/sprites/player-idle-8x.png" width="64" height="64" alt="" aria-hidden="true">
+          </section>
 
-	function setStatusNotice(text) {
-		while (statusNotice.lastChild) {
-			statusNotice.removeChild(statusNotice.lastChild);
-		}
-		const lines = text.split('\n');
-		lines.forEach((line) => {
-			statusNotice.appendChild(document.createTextNode(line));
-			statusNotice.appendChild(document.createElement('br'));
-		});
-	}
+          <section class="rail-panel" aria-labelledby="rail-data-title">
+            <div class="rail-panel__head"><span id="rail-data-title">Build data</span><span>LH-01</span></div>
+            <div class="rail-panel__body">
+              <dl class="data-list">
+                <div class="data-row"><dt>Build</dt><dd>Web 1.3.0</dd></div>
+                <div class="data-row"><dt>Engine</dt><dd>Godot 4.4.1</dd></div>
+                <div class="data-row"><dt>Levels</dt><dd>03</dd></div>
+                <div class="data-row"><dt>Modes</dt><dd>02</dd></div>
+              </dl>
+            </div>
+          </section>
 
-	function displayFailureNotice(err) {
-		console.error(err);
-		if (err instanceof Error) {
-			setStatusNotice(err.message);
-		} else if (typeof err === 'string') {
-			setStatusNotice(err);
-		} else {
-			setStatusNotice('An unknown error occurred.');
-		}
-		setStatusMode('notice');
-		initializing = false;
-	}
+          <section class="rail-panel" aria-labelledby="rail-jump-title">
+            <div class="rail-panel__head"><span id="rail-jump-title">Jump to</span><span>Links</span></div>
+            <div class="rail-panel__body">
+              <div class="rail-stack">
+                <a class="rail-link" href="guide.html"><span class="rail-link__index" aria-hidden="true">01</span><span class="rail-link__text">Controls</span><span class="rail-link__arrow" aria-hidden="true"><span class="arrow-glyph arrow-glyph--small"></span></span></a>
+                <a class="rail-link" href="world.html"><span class="rail-link__index" aria-hidden="true">02</span><span class="rail-link__text">Worlds</span><span class="rail-link__arrow" aria-hidden="true"><span class="arrow-glyph arrow-glyph--small"></span></span></a>
+                <a class="rail-link" href="devlog.html"><span class="rail-link__index" aria-hidden="true">03</span><span class="rail-link__text">Devlog</span><span class="rail-link__arrow" aria-hidden="true"><span class="arrow-glyph arrow-glyph--small"></span></span></a>
+                <a class="rail-link" href="about.html"><span class="rail-link__index" aria-hidden="true">04</span><span class="rail-link__text">Credits</span><span class="rail-link__arrow" aria-hidden="true"><span class="arrow-glyph arrow-glyph--small"></span></span></a>
+              </div>
+            </div>
+          </section>
 
-	const missing = Engine.getMissingFeatures({
-		threads: GODOT_THREADS_ENABLED,
-	});
+          <section class="rail-panel" aria-labelledby="rail-signal-title">
+            <div class="rail-panel__head"><span id="rail-signal-title">Signal found</span><span>W-02</span></div>
+            <div class="rail-panel__body">
+              <div class="info-box info-box--pilot">
+                <h3 class="info-box__title">A private transmission</h3>
+                <p>There is a handwritten message tucked into the second level. It is not a bug. It is the point.</p>
+                <p><a href="world.html#transmission">Read the transcript</a></p>
+              </div>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </main>
 
-	if (missing.length !== 0) {
-		if (GODOT_CONFIG['serviceWorker'] && GODOT_CONFIG['ensureCrossOriginIsolationHeaders'] && 'serviceWorker' in navigator) {
-			let serviceWorkerRegistrationPromise;
-			try {
-				serviceWorkerRegistrationPromise = navigator.serviceWorker.getRegistration();
-			} catch (err) {
-				serviceWorkerRegistrationPromise = Promise.reject(new Error('Service worker registration failed.'));
-			}
-			// There's a chance that installing the service worker would fix the issue
-			Promise.race([
-				serviceWorkerRegistrationPromise.then((registration) => {
-					if (registration != null) {
-						return Promise.reject(new Error('Service worker already exists.'));
-					}
-					return registration;
-				}).then(() => engine.installServiceWorker()),
-				// For some reason, `getRegistration()` can stall
-				new Promise((resolve) => {
-					setTimeout(() => resolve(), 2000);
-				}),
-			]).then(() => {
-				// Reload if there was no error.
-				window.location.reload();
-			}).catch((err) => {
-				console.error('Error while registering service worker:', err);
-			});
-		} else {
-			// Display the message as usual
-			const missingMsg = 'Error\nThe following features required to run Godot projects on the Web are missing:\n';
-			displayFailureNotice(missingMsg + missing.join('\n'));
-		}
-	} else {
-		setStatusMode('progress');
-		engine.startGame({
-			'onProgress': function (current, total) {
-				if (current > 0 && total > 0) {
-					statusProgress.value = current;
-					statusProgress.max = total;
-				} else {
-					statusProgress.removeAttribute('value');
-					statusProgress.removeAttribute('max');
-				}
-			},
-		}).then(() => {
-			setStatusMode('hidden');
-		}, displayFailureNotice);
-	}
-}());
-		</script>
-	</body>
+  <div data-site-footer></div>
+</body>
 </html>
-

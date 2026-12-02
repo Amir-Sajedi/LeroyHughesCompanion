@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Field guide — Leroy Hughes</title>
+  <meta name="description" content="Controls, mechanics, difficulty modes and field tips for Leroy Hughes.">
+  <meta name="theme-color" content="#07080f">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/ui/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/ui/favicon-64.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/ui/favicon-180.png">
+  <link rel="preload" href="assets/fonts/kenney-pixel-square.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Field guide — Leroy Hughes">
+  <meta property="og:description" content="Everything you need to get off the launch pad.">
+  <meta property="og:image" content="assets/img/ui/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="guide">
+  <div data-site-header></div>
+
+  <main id="main">
+    <div class="container">
+      <section class="page-masthead page-masthead--teal" aria-labelledby="guide-title">
+        <div class="page-masthead__inner">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Field guide / pilot manual</p>
+          <h1 id="guide-title">Everything you need to get off the launch pad.</h1>
+          <p class="page-masthead__lede">Four keys, one jump, and a room full of moving metal. The systems are simple; the routes are not.</p>
+          <div class="page-masthead__meta">
+            <span class="tag">Keyboard + touch</span>
+            <span class="tag">Easy / Hard</span>
+            <span class="tag tag--steel">Spoiler-light</span>
+          </div>
+        </div>
+        <span class="page-masthead__index" aria-hidden="true">02</span>
+      </section>
+
+      <div class="shell">
+        <div class="content">
+          <section class="section" id="controls" aria-labelledby="controls-title">
+            <div class="section-label">
+              <span class="section-label__index" aria-hidden="true">01</span>
+              <h2 class="section-label__title" id="controls-title">Command board</h2>
+              <span class="section-label__rule" aria-hidden="true"></span>
+              <span class="section-label__meta">Four inputs</span>
+            </div>
+
+            <div class="control-board">
+              <div class="control-board__grid">
+                <div class="control-cluster">
+                  <h3>On the ground</h3>
+                  <div class="key-row" aria-label="Move with A and D or the arrow keys">
+                    <span class="key">A</span>
+                    <span class="key">D</span>
+                    <span class="meta">or</span>
+                    <span class="key key--wide">Arrows</span>
+                  </div>
+                  <p class="control-caption">Walk left or right. The little pilot has a deliberate pace — commit to the line and use the full runway when you need it.</p>
+                </div>
+
+                <div class="control-cluster">
+                  <h3>In the air</h3>
+                  <div class="key-row" aria-label="Jump with Space">
+                    <span class="key key--wide key--signal">Space</span>
+                  </div>
+                  <p class="control-caption">One jump, clean arc. Jump pads add the height; your timing decides where it lands.</p>
+                </div>
+              </div>
+
+              <hr>
+
+              <ul class="control-list" aria-label="All controls">
+                <li><span class="control-list__label">Move left / right</span><span class="key-row"><span class="key">A</span><span class="key">D</span><span class="meta">or arrow keys</span></span></li>
+                <li><span class="control-list__label">Jump</span><span class="key key--wide key--signal">Space</span></li>
+                <li><span class="control-list__label">Restart the level</span><span class="key">R</span></li>
+                <li><span class="control-list__label">Quit the level</span><span class="key">Esc</span></li>
+                <li><span class="control-list__label">Touch layout</span><span class="tag">On-screen controls</span></li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="section" id="mechanics" aria-labelledby="mechanics-title">
+            <div class="section-label">
+              <span class="section-label__index" aria-hidden="true">02</span>
+              <h2 class="section-label__title" id="mechanics-title">Flight systems</h2>
+              <span class="section-label__rule" aria-hidden="true"></span>
+              <span class="section-label__meta">Six moving parts</span>
+            </div>
+
+            <div class="mechanic-grid">
+              <article class="mechanic-card">
+                <span class="mechanic-card__icon"><img src="assets/img/sprites/player-idle-frame.png" width="32" height="32" alt=""></span>
+                <div>
+                  <h3>The jump</h3>
+                  <p>A single, readable arc. Start the jump early enough to land on the next platform, not on the edge of it.</p>
+                </div>
+              </article>
+
+              <article class="mechanic-card">
+                <span class="mechanic-card__icon"><img src="assets/img/sprites/jump-pad-frame.png" width="28" height="28" alt=""></span>
+                <div>
+                  <h3>Jump pads</h3>
+                  <p>Step on a pad to launch upward. They turn a dead-end wall into a route and a small mistake into a long fall.</p>
+                </div>
+              </article>
+
+              <article class="mechanic-card">
+                <span class="mechanic-card__icon"><img src="assets/img/sprites/saw-frame.png" width="38" height="38" alt=""></span>
+                <div>
+                  <h3>Saws</h3>
+                  <p>Spinning blades travel fixed loops. Watch the full cycle once; the gap is usually wider than it looks.</p>
+                </div>
+              </article>
+
+              <article class="mechanic-card">
+                <span class="mechanic-card__icon"><img src="assets/img/sprites/spike-ball.png" width="28" height="28" alt=""></span>
+                <div>
+                  <h3>Spike balls</h3>
+                  <p>Heavy, obvious, and still dangerous. Give them room rather than trying to thread a perfect pixel.</p>
+                </div>
+              </article>
+
+              <article class="mechanic-card">
+                <span class="mechanic-card__icon"><img src="assets/img/sprites/checkpoint-frame.png" width="64" height="64" alt=""></span>
+                <div>
+                  <h3>Checkpoints</h3>
+                  <p>A lit checkpoint saves the run. After a fall, you return to the last rest instead of the beginning of the level.</p>
+                </div>
+              </article>
+
+              <article class="mechanic-card">
+                <span class="mechanic-card__icon"><img src="assets/img/sprites/timer.png" width="202" height="190" alt=""></span>
+                <div>
+                  <h3>Timer / trophy</h3>
+                  <p>Hard mode adds a 90-second clock. Every level ends at the trophy; reach it before the clock or the room runs out of patience.</p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="section" id="modes" aria-labelledby="modes-title">
+            <div class="section-label">
+              <span class="section-label__index" aria-hidden="true">03</span>
+              <h2 class="section-label__title" id="modes-title">Two ways to fly</h2>
+              <span class="section-label__rule" aria-hidden="true"></span>
+              <span class="section-label__meta">Choose in-game</span>
+            </div>
+
+            <div class="mode-grid">
+              <article class="mode-card">
+                <div class="mode-card__head"><h3>Easy</h3><span class="mode-card__code">MODE / 01</span></div>
+                <ul>
+                  <li>No level timer.</li>
+                  <li>Some traps are removed from the room.</li>
+                  <li>More room to look around and learn the route.</li>
+                  <li>A good first orbit.</li>
+                </ul>
+              </article>
+
+              <article class="mode-card mode-card--hard">
+                <div class="mode-card__head"><h3>Hard</h3><span class="mode-card__code">MODE / 02</span></div>
+                <ul>
+                  <li>90-second timer per level.</li>
+                  <li>Full trap set.</li>
+                  <li>Less margin for a second look.</li>
+                  <li>The intended test of the route.</li>
+                </ul>
+              </article>
+            </div>
+
+            <div class="info-box info-box--quiet" style="margin-top: var(--s-16)">
+              <h3 class="info-box__title">Switching modes</h3>
+              <p>Difficulty is selected in the game menu, not on this site. The companion archive only records what the export contains.</p>
+            </div>
+          </section>
+
+          <section class="section" id="tips" aria-labelledby="tips-title">
+            <div class="section-label">
+              <span class="section-label__index" aria-hidden="true">04</span>
+              <h2 class="section-label__title" id="tips-title">Field notes</h2>
+              <span class="section-label__rule" aria-hidden="true"></span>
+              <span class="section-label__meta">Four habits</span>
+            </div>
+
+            <div class="tips-list">
+              <div class="tip">
+                <span class="tip__no" aria-hidden="true">01</span>
+                <div>
+                  <h3>Read the loop before the leap</h3>
+                  <p>Saw paths repeat. Stand still for one pass, find the rhythm, then move. Most deaths are impatience dressed up as confidence.</p>
+                </div>
+              </div>
+              <div class="tip">
+                <span class="tip__no" aria-hidden="true">02</span>
+                <div>
+                  <h3>Pick the landing first</h3>
+                  <p>Jump pads give you height, not a plan. Find the platform you want before you step on the pad, then hold your line in the air.</p>
+                </div>
+              </div>
+              <div class="tip">
+                <span class="tip__no" aria-hidden="true">03</span>
+                <div>
+                  <h3>Take the checkpoint</h3>
+                  <p>When a room offers a rest, take it. A saved run is worth more than a perfect-looking jump that ends in the dark.</p>
+                </div>
+              </div>
+              <div class="tip">
+                <span class="tip__no" aria-hidden="true">04</span>
+                <div>
+                  <h3>Keep moving on Hard</h3>
+                  <p>Ninety seconds is enough for a clean route. Hesitation costs more than a missed jump; restart with intent rather than drifting back to the start.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <aside class="rail" aria-label="Field guide shortcuts">
+          <section class="play-panel" style="--space-art: url('../assets/img/backgrounds/dawn.webp')" aria-labelledby="guide-play-title">
+            <div class="play-panel__top">
+              <p class="play-panel__label"><span class="status-dot" aria-hidden="true"></span> Launch bay</p>
+              <span class="play-panel__code">v1.3.0</span>
+            </div>
+            <h2 class="play-panel__title" id="guide-play-title">Try the route</h2>
+            <p class="play-panel__meta">Reading is not playing</p>
+            <a class="btn btn--signal" href="play.html">Boot the build <span class="arrow-glyph" aria-hidden="true"></span></a>
+            <img class="play-panel__pilot" src="assets/img/sprites/player-idle-8x.png" width="64" height="64" alt="" aria-hidden="true">
+          </section>
+
+          <section class="rail-panel" aria-labelledby="rail-guide-title">
+            <div class="rail-panel__head"><span id="rail-guide-title">On this page</span><span>01—04</span></div>
+            <div class="rail-panel__body">
+              <div class="rail-stack">
+                <a class="rail-link" href="#controls"><span class="rail-link__index" aria-hidden="true">01</span><span class="rail-link__text">Command board</span><span class="rail-link__arrow" aria-hidden="true"><span class="arrow-glyph arrow-glyph--small"></span></span></a>
+                <a class="rail-link" href="#mechanics"><span class="rail-link__index" aria-hidden="true">02</span><span class="rail-link__text">Flight systems</span><span class="rail-link__arrow" aria-hidden="true"><span class="arrow-glyph arrow-glyph--small"></span></span></a>
+                <a class="rail-link" href="#modes"><span class="rail-link__index" aria-hidden="true">03</span><span class="rail-link__text">Difficulty</span><span class="rail-link__arrow" aria-hidden="true"><span class="arrow-glyph arrow-glyph--small"></span></span></a>
+                <a class="rail-link" href="#tips"><span class="rail-link__index" aria-hidden="true">04</span><span class="rail-link__text">Field notes</span><span class="rail-link__arrow" aria-hidden="true"><span class="arrow-glyph arrow-glyph--small"></span></span></a>
+              </div>
+            </div>
+          </section>
+
+          <section class="rail-panel" aria-labelledby="rail-cheat-title">
+            <div class="rail-panel__head"><span id="rail-cheat-title">Cheat sheet</span><span>Keys</span></div>
+            <div class="rail-panel__body">
+              <dl class="data-list">
+                <div class="data-row"><dt>Move</dt><dd>A / D</dd></div>
+                <div class="data-row"><dt>Jump</dt><dd>Space</dd></div>
+                <div class="data-row"><dt>Restart</dt><dd>R</dd></div>
+                <div class="data-row"><dt>Quit</dt><dd>Esc</dd></div>
+              </dl>
+            </div>
+          </section>
+
+          <div class="info-box">
+            <h3 class="info-box__title">Learn it on Easy</h3>
+            <p>Use Easy to see a room without the clock and with some traps removed. Once the route is in your hands, take it to Hard for the full run.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div data-site-footer></div>
+</body>
+</html>

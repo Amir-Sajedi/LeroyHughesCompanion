@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Style guide — Leroy Hughes</title>
+  <meta name="description" content="The internal visual system for the Leroy Hughes companion archive.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#07080f">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/ui/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/ui/favicon-64.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/ui/favicon-180.png">
+  <link rel="preload" href="assets/fonts/kenney-pixel-square.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="style-guide">
+  <div data-site-header></div>
+
+  <main id="main">
+    <div class="container">
+      <section class="page-masthead page-masthead--violet" aria-labelledby="sg-title">
+        <div class="page-masthead__inner">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Internal / design system</p>
+          <h1 id="sg-title">Style guide.</h1>
+          <p class="page-masthead__lede">A dark, pixel-led translation of an early-2000s console site. Indigo plates, carbon command bars, hard bevels, chamfered corners and warm color reserved for action.</p>
+          <div class="page-masthead__meta">
+            <span class="tag tag--warm">Design system</span>
+            <span class="tag">Tokens / components</span>
+            <span class="tag tag--steel">Internal page</span>
+          </div>
+        </div>
+        <span class="page-masthead__index" aria-hidden="true">SG</span>
+      </section>
+
+      <div class="shell" style="grid-template-columns: minmax(0, 1fr)">
+        <div class="content">
+          <section class="sg-section" aria-labelledby="sg-foundations-title">
+            <div class="section-label">
+              <span class="section-label__index" aria-hidden="true">01</span>
+              <h2 class="section-label__title" id="sg-foundations-title">Foundations</h2>
+              <span class="section-label__rule" aria-hidden="true"></span>
+              <span class="section-label__meta">Color / type / texture</span>
+            </div>
+
+            <div class="sg-stack">
+              <div class="sg-swatch-group">
+                <p class="sg-swatch-title">Core surfaces</p>
+                <div class="swatches">
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-canvas)"></span><span class="swatch__name">Canvas</span><span class="swatch__value">--c-canvas / #10132a</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-space)"></span><span class="swatch__name">Space</span><span class="swatch__value">--c-space / #0b0f2e</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-plate)"></span><span class="swatch__name">Plate</span><span class="swatch__value">--c-plate / #1b2142</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-plate-raised)"></span><span class="swatch__name">Raised plate</span><span class="swatch__value">--c-plate-raised</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-plate-soft)"></span><span class="swatch__name">Soft plate</span><span class="swatch__value">--c-plate-soft</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-inset)"></span><span class="swatch__name">Inset</span><span class="swatch__value">--c-inset / #171b36</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-inset-deep)"></span><span class="swatch__name">Deep inset</span><span class="swatch__value">--c-inset-deep</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-carbon)"></span><span class="swatch__name">Carbon</span><span class="swatch__value">--c-carbon / #07080f</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-line-strong)"></span><span class="swatch__name">Chrome line</span><span class="swatch__value">--c-line-strong</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-bevel-light)"></span><span class="swatch__name">Bevel light</span><span class="swatch__value">--c-bevel-light</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-text)"></span><span class="swatch__name">Ink</span><span class="swatch__value">--c-text / #e6e9f5</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-text-2)"></span><span class="swatch__name">Secondary ink</span><span class="swatch__value">--c-text-2</span></div>
+                </div>
+              </div>
+
+              <div class="sg-swatch-group">
+                <p class="sg-swatch-title">Signals / game accents</p>
+                <div class="swatches">
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-signal)"></span><span class="swatch__name">Signal</span><span class="swatch__value">--c-signal / action</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-amber)"></span><span class="swatch__name">Amber</span><span class="swatch__value">--c-amber / secondary action</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-nav-gold)"></span><span class="swatch__name">Nav gold</span><span class="swatch__value">--c-nav-gold</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-danger)"></span><span class="swatch__name">Danger</span><span class="swatch__value">--c-danger / status only</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-pilot)"></span><span class="swatch__name">Pilot cyan</span><span class="swatch__value">--c-pilot</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-suit)"></span><span class="swatch__name">Suit teal</span><span class="swatch__value">--c-suit</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-visor)"></span><span class="swatch__name">Visor tan</span><span class="swatch__value">--c-visor</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-steel)"></span><span class="swatch__name">Steel</span><span class="swatch__value">--c-steel</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-ember)"></span><span class="swatch__name">Ember</span><span class="swatch__value">--c-ember</span></div>
+                  <div class="swatch"><span class="swatch__chip" style="--swatch: var(--c-violet)"></span><span class="swatch__name">Violet</span><span class="swatch__value">--c-violet</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sg-grid" style="margin-top: var(--s-24)">
+              <div class="type-samples panel">
+                <div class="panel__head"><h3 class="panel__title">Type samples</h3><span class="panel__code">Kenney Pixel Square</span></div>
+                <div class="panel__body">
+                  <div class="type-sample"><span class="type-sample__label">Display / 72</span><span class="wordmark" style="font-size: var(--type-display)">Leroy!</span></div>
+                  <div class="type-sample"><span class="type-sample__label">Heading / 32</span><h2 style="font-size: var(--type-h2)">Three hostile orbits.</h2></div>
+                  <div class="type-sample"><span class="type-sample__label">Subhead / 24</span><h3>Hard mode starts the clock</h3></div>
+                  <div class="type-sample"><span class="type-sample__label">UI / 16</span><span style="font-family: var(--font-display); font-size: var(--type-body)">FLIGHT SYSTEMS / 04 MODULES</span></div>
+                  <div class="type-sample"><span class="type-sample__label">Body / 16 sans</span><p style="margin: 0; color: var(--c-text-2)">Long copy uses the system sans so the pixel face can stay sharp and loud in headings, labels and numbers.</p></div>
+                  <div class="type-sample"><span class="type-sample__label">Micro / 12</span><span class="meta">Web export // build 1.3.0 // archive</span></div>
+                </div>
+              </div>
+
+              <div class="sg-stack">
+                <div class="sg-rule"><strong>Hard edges only</strong><span>No blurred shadows. Bevels are 1px, shadows are solid offsets, and chamfers are 45° cuts.</span></div>
+                <div class="sg-rule"><strong>Warm means action</strong><span>Signal orange is reserved for primary controls, active nav markers and live status. Everything else stays indigo, steel or game accent.</span></div>
+                <div class="sg-rule"><strong>8px rhythm</strong><span>Spacing steps: 2 / 4 / 8 / 12 / 16 / 24 / 32 / 48. Section separation uses 48.</span></div>
+                <div class="sg-rule"><strong>Texture, not glow</strong><span>Carbon layers carry a hard halftone dot pattern. Pixel art keeps <code>image-rendering: pixelated</code>.</span></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="sg-section" aria-labelledby="sg-controls-title">
+            <div class="section-label">
+              <span class="section-label__index" aria-hidden="true">02</span>
+              <h2 class="section-label__title" id="sg-controls-title">Controls</h2>
+              <span class="section-label__rule" aria-hidden="true"></span>
+              <span class="section-label__meta">Buttons / tabs / focus</span>
+            </div>
+
+            <div class="panel">
+              <div class="panel__head"><h3 class="panel__title">Button variants</h3><span class="panel__code">44px min</span></div>
+              <div class="panel__body">
+                <div class="sg-demo">
+                  <button class="btn btn--signal" type="button">Primary action <span class="arrow-glyph" aria-hidden="true"></span></button>
+                  <button class="btn btn--secondary" type="button">Secondary</button>
+                  <button class="btn btn--ghost" type="button">Ghost</button>
+                  <button class="btn btn--signal is-hover" type="button">Hover</button>
+                  <button class="btn btn--signal is-focus" type="button">Focus</button>
+                  <button class="btn btn--signal is-pressed" type="button">Pressed</button>
+                  <button class="btn btn--secondary" type="button" disabled>Disabled</button>
+                </div>
+                <div class="sg-demo" style="margin-top: var(--s-12)">
+                  <button class="btn btn--signal btn--small" type="button">Small action <span class="arrow-glyph" aria-hidden="true"></span></button>
+                  <button class="btn btn--secondary btn--icon" type="button" aria-label="Open"><span class="arrow-glyph" aria-hidden="true"></span></button>
+                  <a class="btn btn--ghost" href="#main">Anchor button <span class="arrow-glyph" aria-hidden="true"></span></a>
+                </div>
+                <div class="sg-code" style="margin-top: var(--s-12)">.btn .btn--signal .btn--secondary .btn--ghost .btn--small .btn--icon</div>
+              </div>
+            </div>
+
+            <div class="sg-grid" style="margin-top: var(--s-16)">
+              <div class="panel">
+                <div class="panel__head"><h3 class="panel__title">Filter / tabs</h3><span class="panel__code">pressed state</span></div>
+                <div class="panel__body">
+                  <div class="tabs" aria-label="Example tabs">
+                    <button class="tab" type="button" aria-pressed="true">All</button>
+                    <button class="tab" type="button" aria-pressed="false">Build</button>
+                    <button class="tab" type="button" aria-pressed="false">Field notes</button>
+                  </div>
+                </div>
+              </div>
+              <div class="panel">
+                <div class="panel__head"><h3 class="panel__title">Keycaps / tags</h3><span class="panel__code">compact UI</span></div>
+                <div class="panel__body">
+                  <div class="key-row"><span class="key">A</span><span class="key">D</span><span class="key key--wide key--signal">Space</span><span class="tag tag--warm">Action</span><span class="tag">Info</span><span class="tag tag--danger">Danger</span></div>
+                  <p class="meta" style="margin-top: var(--s-12)">Keycaps are display type; tags are body microtype.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="sg-section" aria-labelledby="sg-surfaces-title">
+            <div class="section-label">
+              <span class="section-label__index" aria-hidden="true">03</span>
+              <h2 class="section-label__title" id="sg-surfaces-title">Surfaces</h2>
+              <span class="section-label__rule" aria-hidden="true"></span>
+              <span class="section-label__meta">Panels / bevels / texture</span>
+            </div>
+
+            <div class="sg-panels">
+              <div>
+                <p class="sg-panel-label">Plate / default</p>
+                <div class="panel sg-panel-demo"><strong>Plate panel</strong><p class="meta" style="margin: var(--s-8) 0 0">Raised content surface</p></div>
+              </div>
+              <div>
+                <p class="sg-panel-label">Inset</p>
+                <div class="panel panel--inset sg-panel-demo"><strong>Inset panel</strong><p class="meta" style="margin: var(--s-8) 0 0">Rows / recessed content</p></div>
+              </div>
+              <div>
+                <p class="sg-panel-label">Command / halftone</p>
+                <div class="panel panel--command sg-panel-demo"><strong style="color: var(--c-white)">Command layer</strong><p class="meta" style="margin: var(--s-8) 0 0">Nav / section labels</p></div>
+              </div>
+              <div>
+                <p class="sg-panel-label">Raised</p>
+                <div class="panel panel--raised sg-panel-demo"><strong>Raised panel</strong><p class="meta" style="margin: var(--s-8) 0 0">Hover / emphasis</p></div>
+              </div>
+            </div>
+
+            <div class="sg-hero" style="--hero-art: url('../assets/img/backgrounds/level3-galaxy.webp'); margin-top: var(--s-16)">
+              <div class="home-hero__art" aria-hidden="true"></div>
+              <div class="hero-panel__content">
+                <p class="overline">Hero panel</p>
+                <p class="wordmark">Leroy!</p>
+                <p class="lede" style="max-width: 46ch; margin: 0">The wordmark is typeset, not an official logo: pixel face, dark stroke, hard offset shadow, no blur.</p>
+              </div>
+            </div>
+
+            <div class="sg-grid" style="margin-top: var(--s-16)">
+              <div class="panel">
+                <div class="panel__head"><h3 class="panel__title">Section label bar</h3><span class="panel__code">01</span></div>
+                <div class="panel__body">
+                  <div class="section-label" style="margin-bottom: 0">
+                    <span class="section-label__index" aria-hidden="true">01</span>
+                    <h3 class="section-label__title">Mission brief</h3>
+                    <span class="section-label__rule" aria-hidden="true"></span>
+                    <span class="section-label__meta">Read // 02 min</span>
+                  </div>
+                  <p class="meta" style="margin-top: var(--s-12)">Carbon strip, orange index, 1px chrome rule. One per section.</p>
+                </div>
+              </div>
+              <div class="panel">
+                <div class="panel__head"><h3 class="panel__title">Info box</h3><span class="panel__code">Pilot variant</span></div>
+                <div class="panel__body">
+                  <div class="info-box info-box--pilot">
+                    <h3 class="info-box__title">Signal found</h3>
+                    <p>A short note that adds context without becoming another full panel. The left edge carries the accent.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="sg-section" aria-labelledby="sg-content-title">
+            <div class="section-label">
+              <span class="section-label__index" aria-hidden="true">04</span>
+              <h2 class="section-label__title" id="sg-content-title">Content patterns</h2>
+              <span class="section-label__rule" aria-hidden="true"></span>
+              <span class="section-label__meta">Rows / tiles / rail / forms</span>
+            </div>
+
+            <div class="sg-grid" style="margin-bottom: var(--s-16)">
+              <div>
+                <p class="sg-panel-label">News row</p>
+                <div class="news-list">
+                  <a class="news-row" href="#main">
+                    <span class="news-row__index" aria-hidden="true">01</span>
+                    <span class="news-row__body">
+                      <span class="news-row__kicker"><span class="tag tag--warm">Build</span><span class="news-row__meta">Archive note</span></span>
+                      <span class="news-row__title">A dispatch title sits here</span>
+                      <span class="news-row__excerpt">One line of context, clipped on narrow screens.</span>
+                    </span>
+                    <span class="news-row__arrow" aria-hidden="true"><span class="arrow-glyph"></span></span>
+                  </a>
+                </div>
+              </div>
+              <div>
+                <p class="sg-panel-label">Feature tile</p>
+                <article class="feature-tile">
+                  <div class="feature-tile__top">
+                    <span class="feature-tile__icon"><img src="assets/img/sprites/jump-pad-frame.png" width="28" height="28" alt=""></span>
+                    <span class="feature-tile__id">SYS-00</span>
+                  </div>
+                  <h3>Jump pads</h3>
+                  <p>Step on a pad and let it throw you. The extra height is the whole route.</p>
+                  <div class="feature-tile__foot"><span class="meta">Movement</span><span class="arrow-glyph arrow-glyph--small" aria-hidden="true"></span></div>
+                </article>
+              </div>
+            </div>
+
+            <div class="sg-grid" style="margin-bottom: var(--s-16)">
+              <div>
+                <p class="sg-panel-label">Media frame</p>
+                <figure class="media-frame">
+                  <img src="assets/img/screens/title.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Leroy Hughes title screen.">
+                  <figcaption><span>Boot screen</span><span class="media-frame__code">01</span></figcaption>
+                </figure>
+              </div>
+              <div>
+                <p class="sg-panel-label">Play panel / rail</p>
+                <div class="play-panel" style="--space-art: url('../assets/img/backgrounds/space.webp')">
+                  <div class="play-panel__top"><p class="play-panel__label"><span class="status-dot" aria-hidden="true"></span> Launch bay</p><span class="play-panel__code">v1.3.0</span></div>
+                  <h3 class="play-panel__title">Take the controls</h3>
+                  <p class="play-panel__meta">Browser build</p>
+                  <a class="btn btn--signal" href="play.html">Play now <span class="arrow-glyph" aria-hidden="true"></span></a>
+                  <img class="play-panel__pilot" src="assets/img/sprites/player-idle-8x.png" width="64" height="64" alt="" aria-hidden="true">
+                </div>
+                <div class="rail-panel" style="margin-top: var(--s-12)">
+                  <div class="rail-panel__head"><span>Jump to</span><span>Links</span></div>
+                  <div class="rail-panel__body">
+                    <a class="rail-link" href="#main"><span class="rail-link__index" aria-hidden="true">01</span><span class="rail-link__text">On this page</span><span class="rail-link__arrow" aria-hidden="true"><span class="arrow-glyph arrow-glyph--small"></span></span></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <p class="sg-panel-label">Form controls</p>
+            <div class="sg-form">
+              <div class="field">
+                <label for="sg-name">Pilot name</label>
+                <input class="input" id="sg-name" name="sg-name" type="text" value="Leroy" autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="sg-mode">Mode</label>
+                <select class="select" id="sg-mode" name="sg-mode">
+                  <option>Easy</option>
+                  <option>Hard</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="sg-message">Transmission</label>
+                <textarea class="textarea" id="sg-message" name="sg-message" placeholder="Type a message…"></textarea>
+              </div>
+              <div class="sg-choices">
+                <label class="choice choice--box"><input type="checkbox" name="sg-check" checked> Remember the route</label>
+                <label class="choice choice--radio"><input type="radio" name="sg-radio" checked> Easy</label>
+                <label class="choice choice--radio"><input type="radio" name="sg-radio"> Hard</label>
+              </div>
+            </div>
+          </section>
+
+          <section class="sg-section" aria-labelledby="sg-rules-title">
+            <div class="section-label">
+              <span class="section-label__index" aria-hidden="true">05</span>
+              <h2 class="section-label__title" id="sg-rules-title">Rules &amp; responsive</h2>
+              <span class="section-label__rule" aria-hidden="true"></span>
+              <span class="section-label__meta">Do / don’t</span>
+            </div>
+
+            <div class="sg-grid">
+              <div class="panel">
+                <div class="panel__head"><h3 class="panel__title">Fixed rules</h3><span class="panel__code">Required</span></div>
+                <div class="panel__body">
+                  <div class="sg-rule"><strong>One h1 per page</strong><span>The page masthead owns it. Section label bars use h2; cards and notes use h3.</span></div>
+                  <div class="sg-rule" style="margin-top: var(--s-8)"><strong>No warm accents as decoration</strong><span>Orange means a control, active state, live status or urgent note. Indigo and game accents carry the rest.</span></div>
+                  <div class="sg-rule" style="margin-top: var(--s-8)"><strong>Visible focus</strong><span>2px solid signal outline, 2px offset. Never remove focus styling without a replacement.</span></div>
+                  <div class="sg-rule" style="margin-top: var(--s-8)"><strong>Touch targets ≥ 44px</strong><span>Buttons, nav links, rail links, tabs, key interactive rows.</span></div>
+                </div>
+              </div>
+
+              <div class="panel">
+                <div class="panel__head"><h3 class="panel__title">Breakpoints</h3><span class="panel__code">Actual</span></div>
+                <div class="panel__body">
+                  <table class="sg-table">
+                    <thead><tr><th>Width</th><th>Behavior</th></tr></thead>
+                    <tbody>
+                      <tr><td>1440</td><td>Full 1080 shell, 248px rail</td></tr>
+                      <tr><td>1080</td><td>Optional build chip hides</td></tr>
+                      <tr><td>920</td><td>Rail stacks; dual nav becomes menu</td></tr>
+                      <tr><td>780</td><td>Two-up grids become one-up</td></tr>
+                      <tr><td>640</td><td>Compact header and controls</td></tr>
+                      <tr><td>360</td><td>Single column, 12px gutters</td></tr>
+                    </tbody>
+                  </table>
+                  <p class="meta" style="margin-top: var(--s-12)">Tested at 360 / 768 / 1440. Motion collapses under <code>prefers-reduced-motion</code>.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-box info-box--quiet" style="margin-top: var(--s-16)">
+              <h3 class="info-box__title">Missing DESIGN.md</h3>
+              <p>This system is a reconstruction from the master brief’s dark-theme mapping and component inventory. The binding record is <code>docs/DESIGN-RECONSTRUCTION.md</code>; deviations are listed in <code>README.md</code>.</p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div data-site-footer></div>
+</body>
+</html>
